@@ -1,0 +1,9 @@
+::This is a simple batch script that removes temporary files from the folders; TEMP and %TEMP%
+
+@echo off
+set "SOURCE=C:\Users\YourName\Documents"
+set "DEST=D:\Backups\Documents"
+
+robocopy "%SOURCE%" "%DEST%" /E /XO /R:2 /W:5 /LOG:"%DEST%\backup.log"
+echo Backup complete.
+pause
