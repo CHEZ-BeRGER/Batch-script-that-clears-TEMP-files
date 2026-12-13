@@ -1,5 +1,3 @@
-::This is a simple batch script that removes temporary files from the folders; TEMP and %TEMP%
-
 @echo off
 set "SOURCE=C:\Users\YourName\Documents"
 set "DEST=D:\Backups\Documents"
